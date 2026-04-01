@@ -101,9 +101,9 @@ export default function Home() {
             <button
               key={cred.role}
               onClick={() => handleDemoLogin(cred.email, cred.password)}
-              className="rounded-xl border border-border bg-card p-5 shadow-card hover:shadow-card-hover hover:border-primary/40 transition-all text-left group"
+              className="rounded-xl border border-border bg-card p-5 shadow-card hover:shadow-card-hover hover:border-primary/40 transition-all text-center sm:text-left group"
             >
-              <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center mb-3 text-primary-foreground">
+              <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center mb-3 text-primary-foreground mx-auto sm:mx-0">
                 {demoIcons[cred.role]}
               </div>
               <h3 className="font-heading font-semibold text-foreground">{cred.role}</h3>
